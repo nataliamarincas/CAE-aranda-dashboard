@@ -408,7 +408,8 @@
   }
   // Nivel de atención (pedido de Natalia, 2026-10-26): el CAE es el primer nivel; los demás
   // grupos, el segundo. Se toma el grupo responsable ACTUAL: un caso escalado cuenta en nivel 2.
-  const GRUPOS_NIVEL1 = ["Gestores de CAE"];
+  // "Gestores de CAE - Apoyo" (Apoyo CAE) también es del CAE (Natalia, 2026-11-30).
+  const GRUPOS_NIVEL1 = ["Gestores de CAE", "Gestores de CAE - Apoyo"];
   const NIVELES_ATENCION = ["Nivel 1 · CAE", "Nivel 2 · Otras áreas"];
   /* Perfil del estudiante por caso (data/perfil_casos.json; decisiones de Natalia del 2026-10-28 y
      2026-10-30 para que todo responda a los filtros): nivel, periodicidad, beneficio, convocatoria
