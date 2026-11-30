@@ -442,6 +442,10 @@
       buildMsDropHTML("periodicidad", "Periodicidad", "bi-calendar3", opciones("periodicidad"), filterObj) +
       (P.valores.plan ? buildMsDropHTML("planEstudio", "Plan de estudio", "bi-journal-text", opciones("plan"), filterObj) : "");
   }
+  // Seguimiento operativo (Natalia, 2026-11-30): el apoyo del CAE se ve dentro de "Gestores de CAE" en los
+  // filtros de grupo y en la comparativa por grupos. Las tablas de casos siguen mostrando el grupo de Aranda.
+  const GRUPO_CAE = "Gestores de CAE";
+  function grupoSeguimiento(r) { return GRUPOS_NIVEL1.indexOf(r.grupo_responsable) !== -1 ? GRUPO_CAE : r.grupo_responsable; }
   function nivelAtencion(r) { return GRUPOS_NIVEL1.indexOf(r.grupo_responsable) !== -1 ? NIVELES_ATENCION[0] : NIVELES_ATENCION[1]; }
   // "Fuera del reporte": el caso dejó de venir en el export de Aranda (normalmente porque
   // se escaló a un grupo que no está en el reporte). Se conserva con su último estado
@@ -1484,7 +1488,7 @@
       buildMsDropHTML("clasificacion", "Motivo", "bi-exclamation-triangle", MOTIVOS_ATENCION, ATENCION_FILTER) +
       buildMsDropHTML("nivel1", "Tipo de servicio", "bi-collection", catsPresentes().filter(function (c) { return base.some(function (r) { return nivel1Effective(r) === c; }); }), ATENCION_FILTER) +
       buildMsDropHTML("nivel2", "Categoría 1", "bi-diagram-2", Array.from(new Set(enCat.map(cat1))).sort(), ATENCION_FILTER) +
-      buildMsDropHTML("grupo", "Grupo", "bi-building", uniqueVals(base, "grupo_responsable"), ATENCION_FILTER) +
+      buildMsDropHTML("grupo", "Grupo", "bi-building", Array.from(new Set(base.map(grupoSeguimiento).filter(function (v) { return v && v !== "N/A"; }))).sort(), ATENCION_FILTER) +
       buildMsDropHTML("responsable", "Responsable", "bi-person", uniqueVals(base, "responsable"), ATENCION_FILTER) +
       buildMsDropHTML("estado", "Estado", "bi-circle-half", uniqueVals(base, "estado"), ATENCION_FILTER) + dropsPerfil(ATENCION_FILTER);
     bar.innerHTML = '<div class="gfb-inner"><span class="gfb-title"><i class="bi bi-funnel-fill"></i> Filtros</span>' +
@@ -1550,7 +1554,7 @@
       if (f.clasificacion.length && f.clasificacion.indexOf(motivoAtencion(r)) === -1) return false;
       if (f.nivel1.length && f.nivel1.indexOf(n1) === -1) return false;
       if (f.nivel2.length && f.nivel2.indexOf(cat1(r)) === -1) return false;
-      if (f.grupo.length && f.grupo.indexOf(r.grupo_responsable) === -1) return false;
+      if (f.grupo.length && f.grupo.indexOf(grupoSeguimiento(r)) === -1) return false;
       if (f.responsable.length && f.responsable.indexOf(r.responsable) === -1) return false;
       if (f.estado.length && f.estado.indexOf(r.estado) === -1) return false;
       if (!pasaPerfilCaso(f, r)) return false;
@@ -1967,7 +1971,7 @@
   function pasaFiltroCasoResp(r) {
     if (RESP_FILTER.nivel1.length && RESP_FILTER.nivel1.indexOf(nivel1Effective(r)) === -1) return false;
     if (RESP_FILTER.tipoRegistro.length && RESP_FILTER.tipoRegistro.indexOf(r.tipo_registro) === -1) return false;
-    if (RESP_FILTER.grupo.length && RESP_FILTER.grupo.indexOf(r.grupo_responsable) === -1) return false;
+    if (RESP_FILTER.grupo.length && RESP_FILTER.grupo.indexOf(grupoSeguimiento(r)) === -1) return false;
     return pasaPerfilCaso(RESP_FILTER, r);
   }
   function hayFiltroCasoResp() { return !!(RESP_FILTER.nivel1.length || RESP_FILTER.tipoRegistro.length || RESP_FILTER.grupo.length || RESP_FILTER.nivelEstudio.length || RESP_FILTER.periodicidad.length || RESP_FILTER.planEstudio.length); }
@@ -2219,7 +2223,7 @@
   function populateRespFilterBar() {
     const bar = document.getElementById("respFilterBar"); if (!bar) return;
     const respSet = new Set(), grupoSet = new Set(), canalSet = new Set();
-    STATE.rawCasos.forEach(function (r) { if (r.responsable) respSet.add(r.responsable); if (r.grupo_responsable) grupoSet.add(r.grupo_responsable); if (r.tipo_registro) canalSet.add(r.tipo_registro); });
+    STATE.rawCasos.forEach(function (r) { if (r.responsable) respSet.add(r.responsable); if (r.grupo_responsable) grupoSet.add(grupoSeguimiento(r)); if (r.tipo_registro) canalSet.add(r.tipo_registro); });
     const dropsHtml = buildMsDropHTML("responsable", "Responsable", "bi-person", Array.from(respSet).sort(), RESP_FILTER) +
       buildMsDropHTML("grupo", "Grupo", "bi-building", Array.from(grupoSet).sort(), RESP_FILTER) +
       buildMsDropHTML("nivel1", "Tipo de servicio", "bi-collection", catsPresentes(), RESP_FILTER) +
@@ -2715,7 +2719,7 @@
 
   function filtrarCasosGrupos() {
     return STATE.rawCasos.filter(function (r) {
-      if (GRUPO_FILTER.grupo.length && GRUPO_FILTER.grupo.indexOf(r.grupo_responsable) === -1) return false;
+      if (GRUPO_FILTER.grupo.length && GRUPO_FILTER.grupo.indexOf(grupoSeguimiento(r)) === -1) return false;
       if (GRUPO_FILTER.nivel1.length && GRUPO_FILTER.nivel1.indexOf(nivel1Effective(r)) === -1) return false;
       if (!pasaPerfilCaso(GRUPO_FILTER, r)) return false;
       if (GRUPO_FILTER.fechaDesde && (r.fecha_registro || "") < GRUPO_FILTER.fechaDesde) return false;
@@ -2726,7 +2730,7 @@
   function computeGrupoStats(filtered) {
     const byGrupo = {};
     filtered.forEach(function (r) {
-      const g = r.grupo_responsable || "Sin grupo";
+      const g = grupoSeguimiento(r) || "Sin grupo";
       if (!byGrupo[g]) byGrupo[g] = { grupo: g, total: 0, abiertos: 0, vencidosAbiertos: 0, criticosAbiertos: 0, vencidosCerrados: 0,
         ansReal: contadorAnsReal(), sumTiempo: 0, responsables: {} };
       const d = byGrupo[g];
@@ -2757,7 +2761,7 @@
   function populateGrupoFilterBar() {
     const bar = document.getElementById("gruposFilterBar"); if (!bar) return;
     const grupoSet = new Set();
-    STATE.rawCasos.forEach(function (r) { if (r.grupo_responsable) grupoSet.add(r.grupo_responsable); });
+    STATE.rawCasos.forEach(function (r) { if (r.grupo_responsable) grupoSet.add(grupoSeguimiento(r)); });
     const dropsHtml = buildMsDropHTML("grupo", "Grupo", "bi-building", Array.from(grupoSet).sort(), GRUPO_FILTER) +
       buildMsDropHTML("nivel1", "Tipo de servicio", "bi-diagram-2", catsPresentes(), GRUPO_FILTER) + dropsPerfil(GRUPO_FILTER);
     bar.innerHTML = '<div class="gfb-inner"><span class="gfb-title"><i class="bi bi-funnel-fill"></i> Filtros</span>' +
