@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-01T17:37:43.741279",
+  "generado_en": "2026-12-01T21:48:00.925207",
   "fuente": "Notion · Cronograma Journey · Estudiantes Antiguos",
   "fuente_url": "https://app.notion.com/p/3ce8758f4cc280daa475da39fcd1a557",
-  "avance": 17.4,
+  "avance": 18.1,
   "actividades": [
     {
       "actividad": "Correo Reintegro · Semestral · Pos",
@@ -559,8 +559,8 @@
     {
       "actividad": "Envió Pagina Valores de matrícula",
       "categoria": "Correo",
-      "estado": "En preparación",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-01",
       "fin": null,
       "fecha_exacta": true,
