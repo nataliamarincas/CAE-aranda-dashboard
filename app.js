@@ -1994,8 +1994,12 @@
      entra quien es responsable de un caso de ese grupo registrado, atendido o cerrado en el período, o
      que tiene uno abierto hoy. */
   const GRUPO_APOYO_CAE = "Gestores de CAE - Apoyo";
+  // Las tareas no traen grupo: las del apoyo se asignan al usuario genérico "Apoyo Gestor CAE"
+  // (1.208 tareas desde oct-2026). Con "Solo asesores del CAE" aparece con sus tareas aunque no tenga casos.
+  function esUsuarioApoyoCAE(nombre) { return /^apoyo gestor cae$/i.test(String(nombre || "").trim()); }
   function personasApoyoCAE(rg) {
     const m = {};
+    STATE.rawTareas.forEach(function (t) { if (esUsuarioApoyoCAE(t.responsable)) m[t.responsable] = true; });
     STATE.rawCasos.forEach(function (r) {
       if (r.grupo_responsable !== GRUPO_APOYO_CAE || !r.responsable || !pasaFiltroCasoResp(r)) return;
       if (enRango(r.fecha_registro, rg) || enRango(r.fecha_atencion_real, rg) || enRango(r.fecha_cierre, rg) || esAbierto(r)) m[r.responsable] = true;
