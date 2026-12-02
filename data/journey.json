@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-02T15:04:50.548432",
+  "generado_en": "2026-12-02T16:33:57.719575",
   "fuente": "Notion · Cronograma Journey · Estudiantes Antiguos",
   "fuente_url": "https://app.notion.com/p/3ce8758f4cc280daa475da39fcd1a557",
-  "avance": 18.1,
+  "avance": 21.0,
   "actividades": [
     {
       "actividad": "Correo Reintegro · Semestral · Pos",
@@ -579,8 +579,8 @@
     {
       "actividad": "Renovación ICETEX · envío 2 de 2 · Bimestral · Pre y Pos",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-02",
       "fin": null,
       "fecha_exacta": true,
@@ -599,8 +599,8 @@
     {
       "actividad": "Renovación ICETEX · envío 2 de 2 · Cuatrimestral · Pre",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-02",
       "fin": null,
       "fecha_exacta": true,
@@ -619,8 +619,8 @@
     {
       "actividad": "Renovación crédito corto plazo · envío 2 de 2 · Bimestral · Pre y Pos",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-02",
       "fin": null,
       "fecha_exacta": true,
@@ -639,8 +639,8 @@
     {
       "actividad": "Renovación crédito corto plazo · envío 2 de 2 · Cuatrimestral · Pre",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-02",
       "fin": null,
       "fecha_exacta": true,
