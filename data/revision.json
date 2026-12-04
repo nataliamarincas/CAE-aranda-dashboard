@@ -1,9 +1,180 @@
 {
-  "generado_en": "2026-12-04T10:30:16.938774+00:00",
-  "ultima_sincronizacion": "2026-12-03 16:57",
+  "generado_en": "2026-12-04T17:31:56.456744+00:00",
+  "ultima_sincronizacion": "2026-12-04 12:31",
   "estado": "alerta",
   "dias_revisados": 7,
   "hallazgos": [
+    {
+      "id": "cambios_masivos",
+      "nivel": "alerta",
+      "sync": "2026-12-04 12:31",
+      "n": 793,
+      "casos": [],
+      "titulo": "793 casos cambiaron en una sola sincronización",
+      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
+      "reciente": true
+    },
+    {
+      "id": "persona_masiva",
+      "nivel": "aviso",
+      "sync": "2026-12-04 12:31",
+      "n": 72,
+      "casos": [
+        "RQ102",
+        "RQ122",
+        "RQ131",
+        "RQ133",
+        "RQ142",
+        "RQ158",
+        "RQ162",
+        "RQ170",
+        "RQ172",
+        "RQ173",
+        "RQ183",
+        "RQ188",
+        "RQ190",
+        "RQ201",
+        "RQ211"
+      ],
+      "persona": "Juan Camilo Alvarez Castillo",
+      "titulo": "Juan Camilo Alvarez Castillo: 72 casos con cambios en una sincronización",
+      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
+      "reciente": true
+    },
+    {
+      "id": "persona_masiva",
+      "nivel": "aviso",
+      "sync": "2026-12-04 12:31",
+      "n": 69,
+      "casos": [
+        "RQ347",
+        "RQ348",
+        "RQ357",
+        "RQ369",
+        "RQ374",
+        "RQ378",
+        "RQ379",
+        "RQ381",
+        "RQ382",
+        "RQ383",
+        "RQ384",
+        "RQ389",
+        "RQ390",
+        "RQ397",
+        "RQ398"
+      ],
+      "persona": "Santiago Gomez Murcia",
+      "titulo": "Santiago Gomez Murcia: 69 casos con cambios en una sincronización",
+      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
+      "reciente": true
+    },
+    {
+      "id": "persona_masiva",
+      "nivel": "aviso",
+      "sync": "2026-12-04 12:31",
+      "n": 68,
+      "casos": [
+        "RQ-2404",
+        "RQ-2423",
+        "RQ-4092",
+        "RQ-4291",
+        "RQ-5503",
+        "RQ-5763",
+        "RQ-5963",
+        "RQ-5998",
+        "RQ-7066",
+        "RQ-7529",
+        "RQ-7857",
+        "RQ-8174",
+        "RQ108",
+        "RQ113",
+        "RQ116"
+      ],
+      "persona": "Alexander Mejia",
+      "titulo": "Alexander Mejia: 68 casos con cambios en una sincronización",
+      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
+      "reciente": true
+    },
+    {
+      "id": "persona_masiva",
+      "nivel": "aviso",
+      "sync": "2026-12-04 12:31",
+      "n": 51,
+      "casos": [
+        "RQ104",
+        "RQ114",
+        "RQ123",
+        "RQ134",
+        "RQ155",
+        "RQ175",
+        "RQ185",
+        "RQ191",
+        "RQ192",
+        "RQ208",
+        "RQ216",
+        "RQ224",
+        "RQ243",
+        "RQ256",
+        "RQ261"
+      ],
+      "persona": "Paola Andrea García Diaz",
+      "titulo": "Paola Andrea García Diaz: 51 casos con cambios en una sincronización",
+      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
+      "reciente": true
+    },
+    {
+      "id": "persona_masiva",
+      "nivel": "aviso",
+      "sync": "2026-12-04 12:31",
+      "n": 43,
+      "casos": [
+        "RQ145",
+        "RQ147",
+        "RQ148",
+        "RQ151",
+        "RQ153",
+        "RQ154",
+        "RQ159",
+        "RQ161",
+        "RQ165",
+        "RQ189",
+        "RQ199",
+        "RQ205",
+        "RQ207",
+        "RQ210",
+        "RQ213"
+      ],
+      "persona": "Juan David Cortes Gonzalez",
+      "titulo": "Juan David Cortes Gonzalez: 43 casos con cambios en una sincronización",
+      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
+      "reciente": true
+    },
+    {
+      "id": "salieron_del_export",
+      "nivel": "aviso",
+      "sync": "2026-12-04 12:31",
+      "n": 101,
+      "casos": [
+        "RQ-1781",
+        "RQ-1790",
+        "RQ-1800",
+        "RQ-1801",
+        "RQ-1885",
+        "RQ-1886",
+        "RQ-1889",
+        "RQ-1890",
+        "RQ-1892",
+        "RQ-1893",
+        "RQ-1894",
+        "RQ-1895",
+        "RQ-1897",
+        "RQ-1904",
+        "RQ-1997"
+      ],
+      "titulo": "101 casos dejaron de venir en la exportación",
+      "detalle": "Revise si el reporte de Aranda cambió de filtro o de rango de fechas.",
+      "reciente": true
+    },
     {
       "id": "cambios_masivos",
       "nivel": "alerta",
@@ -12,7 +183,7 @@
       "casos": [],
       "titulo": "697 casos cambiaron en una sola sincronización",
       "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
-      "reciente": true
+      "reciente": false
     },
     {
       "id": "salieron_del_export",
@@ -38,7 +209,7 @@
       ],
       "titulo": "654 casos dejaron de venir en la exportación",
       "detalle": "Revise si el reporte de Aranda cambió de filtro o de rango de fechas.",
-      "reciente": true
+      "reciente": false
     }
   ]
 }
