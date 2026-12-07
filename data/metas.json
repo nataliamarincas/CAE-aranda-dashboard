@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-07T02:13:29.518996",
+  "generado_en": "2026-12-07T17:19:30.723831",
   "fuente": "Notion · TAREAS CAE",
   "fuente_url": "https://app.notion.com/p/7ef8758f4cc28306bc7a81f9de2fa83b",
-  "avance_general": 75.0,
+  "avance_general": 83.3,
   "proyectos": [
     {
       "id": "3de8758f4cc280278444eb334b5461c5",
@@ -100,8 +100,8 @@
       "responsables": [],
       "documentos": "https://app.notion.com/p/Journey-Rematr-cula-2026-3ce8758f4cc280daa475da39fcd1a557",
       "tareas_total": 5,
-      "tareas_completas": 2,
-      "progreso": 40.0,
+      "tareas_completas": 4,
+      "progreso": 80.0,
       "url": "https://app.notion.com/p/JOURNEY-MAP-3de8758f4cc2808f883bd91bc1e72b83"
     }
   ],
@@ -280,8 +280,8 @@
     {
       "id": "3f28758f4cc280468fc7d41af5defcff",
       "nombre": "JOURNEY REINTEGROS",
-      "estado": "En proceso",
-      "grupo": "en_curso",
+      "estado": "Finalizado",
+      "grupo": "completo",
       "prioridad": "Sin prioridad",
       "vencimiento": null,
       "asignados": [
@@ -348,8 +348,8 @@
       "proyecto": "RE-MATRÍCULA 2027-1S / 2027-1C",
       "descripcion": "",
       "subtareas_total": 3,
-      "subtareas_listas": 2,
-      "progreso": 66.7,
+      "subtareas_listas": 3,
+      "progreso": 100.0,
       "url": "https://app.notion.com/p/CREACI-N-DE-PIEZAS-REINTEGRO-3de8758f4cc2806f9bddfa17c37c2e72"
     },
     {
@@ -410,8 +410,8 @@
     {
       "id": "3de8758f4cc280c9a9f2c1a51875d003",
       "nombre": "JOURNEY BIMESTRAL",
-      "estado": "En proceso",
-      "grupo": "en_curso",
+      "estado": "Finalizado",
+      "grupo": "completo",
       "prioridad": "Alta",
       "vencimiento": "2026-11-26",
       "asignados": [
@@ -421,8 +421,8 @@
       "proyecto": "JOURNEY MAP",
       "descripcion": "El jueves 19 de nov revisar journey bimestral completo y hecho (qué piezas y cuándo vamos a enviar)",
       "subtareas_total": 4,
-      "subtareas_listas": 1,
-      "progreso": 25.0,
+      "subtareas_listas": 3,
+      "progreso": 75.0,
       "url": "https://app.notion.com/p/JOURNEY-BIMESTRAL-3de8758f4cc280c9a9f2c1a51875d003"
     },
     {
@@ -557,8 +557,8 @@
     {
       "id": "3ff8758f4cc280d29a2dd25d1e76b595",
       "nombre": "Creación de Bases",
-      "estado": "Sin empezar",
-      "grupo": "pendiente",
+      "estado": "Listo",
+      "grupo": "completo",
       "fecha": "2026-10-31",
       "tareas": [
         "3de8758f4cc2806f9bddfa17c37c2e72"
@@ -745,8 +745,8 @@
     {
       "id": "3df8758f4cc280419d3ac0b5e11a16a1",
       "nombre": "Creación de Textos",
-      "estado": "En curso",
-      "grupo": "en_curso",
+      "estado": "Listo",
+      "grupo": "completo",
       "fecha": "2026-09-18",
       "tareas": [
         "3de8758f4cc280c9a9f2c1a51875d003"
@@ -756,8 +756,8 @@
     {
       "id": "3df8758f4cc280d9b2dedfe692c4c26e",
       "nombre": "Creación de Piezas",
-      "estado": "En curso",
-      "grupo": "en_curso",
+      "estado": "Listo",
+      "grupo": "completo",
       "fecha": null,
       "tareas": [
         "3de8758f4cc280c9a9f2c1a51875d003"
