@@ -1,9 +1,18 @@
 {
-  "generado_en": "2026-12-09T01:29:58.180787+00:00",
+  "generado_en": "2026-12-09T05:17:38.960673+00:00",
   "ultima_sincronizacion": "2026-12-07 17:16",
-  "estado": "ok",
+  "estado": "alerta",
   "dias_revisados": 7,
   "hallazgos": [
+    {
+      "id": "casos_desactualizados",
+      "nivel": "alerta",
+      "n": 2,
+      "casos": [],
+      "titulo": "No hay casos registrados desde el 2026-12-07",
+      "detalle": "Puede que el archivo Casos.xlsx de Drive no se haya actualizado. Suba la exportación del día.",
+      "reciente": true
+    },
     {
       "id": "cambios_masivos",
       "nivel": "alerta",
