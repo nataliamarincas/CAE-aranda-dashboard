@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-09T05:17:38.907541",
+  "generado_en": "2026-12-09T17:34:26.300660",
   "fuente": "Notion · Cronograma Journey · Estudiantes Antiguos",
   "fuente_url": "https://app.notion.com/p/3ce8758f4cc280daa475da39fcd1a557",
-  "avance": 21.0,
+  "avance": 23.2,
   "actividades": [
     {
       "actividad": "Correo Reintegro · Semestral · Pos",
@@ -695,8 +695,8 @@
     {
       "actividad": "Correo 0 · Bimestral · Pre y Pos",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-09",
       "fin": null,
       "fecha_exacta": true,
@@ -715,8 +715,8 @@
     {
       "actividad": "Correo 0 · Cuatrimestral · Pre",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-09",
       "fin": null,
       "fecha_exacta": true,
@@ -735,8 +735,8 @@
     {
       "actividad": "Envió Proceso de Formalización",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-09",
       "fin": null,
       "fecha_exacta": true,
