@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-10T09:11:00.331566",
+  "generado_en": "2026-12-10T18:31:06.950658",
   "fuente": "Notion · Cronograma Journey · Estudiantes Antiguos",
   "fuente_url": "https://app.notion.com/p/3ce8758f4cc280daa475da39fcd1a557",
   "avance": 23.2,
@@ -755,8 +755,8 @@
     {
       "actividad": "Correo 1 · Bimestral · Pre y Pos",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
       "inicio": "2026-12-12",
       "fin": null,
       "fecha_exacta": true,
@@ -773,8 +773,8 @@
     {
       "actividad": "Correo 1 · Cuatrimestral · Pre",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
       "inicio": "2026-12-12",
       "fin": null,
       "fecha_exacta": true,
@@ -793,8 +793,8 @@
     {
       "actividad": "Correo 1A · Semestral · Pre",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
       "inicio": "2026-12-12",
       "fin": null,
       "fecha_exacta": true,
@@ -813,8 +813,8 @@
     {
       "actividad": "Correo 1B · Semestral · Pos",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
       "inicio": "2026-12-12",
       "fin": null,
       "fecha_exacta": true,
@@ -866,7 +866,7 @@
       "responsables": [
         "Natalia Marin Castro"
       ],
-      "pieza": null,
+      "pieza": "https://app.notion.com/p/Estudiante-Antiguo-Bimestral-Correo-2-3d08758f4cc280dea79ae6fd9aa34912",
       "semana": "J14 · Semana 3 · Diciembre 2026",
       "url": "https://app.notion.com/p/Correo-2-Bimestral-Pre-y-Pos-4138758f4cc2801ea4a9d3f4c36eb96a"
     },
