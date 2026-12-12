@@ -1,44 +1,7 @@
 {
-  "generado_en": "2026-12-11T17:07:20.757579+00:00",
+  "generado_en": "2026-12-12T06:49:39.127805+00:00",
   "ultima_sincronizacion": "2026-12-11 12:07",
   "estado": "ok",
   "dias_revisados": 7,
-  "hallazgos": [
-    {
-      "id": "cambios_masivos",
-      "nivel": "alerta",
-      "sync": "2026-12-04 12:31",
-      "n": 793,
-      "casos": [],
-      "titulo": "793 casos cambiaron en una sola sincronización",
-      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
-      "reciente": false
-    },
-    {
-      "id": "salieron_del_export",
-      "nivel": "aviso",
-      "sync": "2026-12-04 12:31",
-      "n": 101,
-      "casos": [
-        "RQ-1781",
-        "RQ-1790",
-        "RQ-1800",
-        "RQ-1801",
-        "RQ-1885",
-        "RQ-1886",
-        "RQ-1889",
-        "RQ-1890",
-        "RQ-1892",
-        "RQ-1893",
-        "RQ-1894",
-        "RQ-1895",
-        "RQ-1897",
-        "RQ-1904",
-        "RQ-1997"
-      ],
-      "titulo": "101 casos dejaron de venir en la exportación",
-      "detalle": "Revise si el reporte de Aranda cambió de filtro o de rango de fechas.",
-      "reciente": false
-    }
-  ]
+  "hallazgos": []
 }
