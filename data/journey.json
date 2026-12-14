@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-14T15:35:16.486338",
+  "generado_en": "2026-12-14T17:52:40.390505",
   "fuente": "Notion · Cronograma Journey · Estudiantes Antiguos",
   "fuente_url": "https://app.notion.com/p/3ce8758f4cc280daa475da39fcd1a557",
-  "avance": 26.1,
+  "avance": 26.2,
   "actividades": [
     {
       "actividad": "Correo Reintegro · Semestral · Pos",
@@ -753,6 +753,26 @@
       "url": "https://app.notion.com/p/Envi-Proceso-de-Formalizaci-n-4248758f4cc2805182a5ec0ec54c4df8"
     },
     {
+      "actividad": "Envió canales de atención 1de 3",
+      "categoria": "Correo",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
+      "inicio": "2026-12-11",
+      "fin": null,
+      "fecha_exacta": true,
+      "nivel": "Pregrado y Posgrado",
+      "periodicidad": "Todas",
+      "periodo": "—",
+      "secuencia": "",
+      "variante": "",
+      "responsables": [
+        "Natalia Marin Castro"
+      ],
+      "pieza": "https://app.notion.com/p/Envio-canales-de-atenci-n-4368758f4cc280aba4b0fd3f57a52519",
+      "semana": "",
+      "url": "https://app.notion.com/p/Envi-canales-de-atenci-n-1de-3-4368758f4cc2801cb11ce80608e2d511"
+    },
+    {
       "actividad": "Correo 1 · Bimestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Enviado / Realizado",
@@ -891,6 +911,26 @@
       "url": "https://app.notion.com/p/Correo-2-Cuatrimestral-Pre-4138758f4cc281fbb2abeddb943b7f57"
     },
     {
+      "actividad": "Envió canales de atención 2 de 3",
+      "categoria": "Correo",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
+      "inicio": "2026-12-16",
+      "fin": null,
+      "fecha_exacta": true,
+      "nivel": "Pregrado y Posgrado",
+      "periodicidad": "Todas",
+      "periodo": "—",
+      "secuencia": "",
+      "variante": "",
+      "responsables": [
+        "Natalia Marin Castro"
+      ],
+      "pieza": "https://app.notion.com/p/Envio-canales-de-atenci-n-4368758f4cc280aba4b0fd3f57a52519",
+      "semana": "",
+      "url": "https://app.notion.com/p/Envi-canales-de-atenci-n-2-de-3-4368758f4cc280499ad8e0b20ddbb1f8"
+    },
+    {
       "actividad": "Correo 2 (2 de 2) · Semestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
@@ -911,31 +951,11 @@
       "url": "https://app.notion.com/p/Correo-2-2-de-2-Semestral-Pre-y-Pos-4138758f4cc281bcb470fbac2dd23eb2"
     },
     {
-      "actividad": "Correo 2.1 (1 de 10) · Semestral · Pre y Pos",
-      "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2026-12-21",
-      "fin": null,
-      "fecha_exacta": true,
-      "nivel": "Pregrado y Posgrado",
-      "periodicidad": "Semestral",
-      "periodo": "2027 1S",
-      "secuencia": "2.1",
-      "variante": "",
-      "responsables": [
-        "Natalia Marin Castro"
-      ],
-      "pieza": "https://app.notion.com/p/Recordatorio-Matr-cula-Financiera-Semestral-PRE-y-POS-Correo-2-1-recordatorio-pago-matr-cula-fina-3d88758f4cc280609e59ca1ea8f25df3",
-      "semana": "K6 y K8 · Semana 4 · Diciembre 2026",
-      "url": "https://app.notion.com/p/Correo-2-1-1-de-10-Semestral-Pre-y-Pos-4138758f4cc281578f6ddcc194a7ed44"
-    },
-    {
       "actividad": "Correo 2.1 (1 de 4) · Bimestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2026-12-21",
+      "inicio": "2026-12-17",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
@@ -953,7 +973,7 @@
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2026-12-21",
+      "inicio": "2026-12-17",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado",
@@ -969,11 +989,11 @@
       "url": "https://app.notion.com/p/Correo-2-1-1-de-4-Cuatrimestral-Pre-4138758f4cc281bb84aed6b9bb3b43a4"
     },
     {
-      "actividad": "Correo 2.1 (2 de 10) · Semestral · Pre y Pos",
+      "actividad": "Correo 2.1 (1 de 4) · Semestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2026-12-23",
+      "inicio": "2026-12-17",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
@@ -986,14 +1006,14 @@
       ],
       "pieza": "https://app.notion.com/p/Recordatorio-Matr-cula-Financiera-Semestral-PRE-y-POS-Correo-2-1-recordatorio-pago-matr-cula-fina-3d88758f4cc280609e59ca1ea8f25df3",
       "semana": "K6 y K8 · Semana 4 · Diciembre 2026",
-      "url": "https://app.notion.com/p/Correo-2-1-2-de-10-Semestral-Pre-y-Pos-4138758f4cc281028cd6e21bbc04418b"
+      "url": "https://app.notion.com/p/Correo-2-1-1-de-4-Semestral-Pre-y-Pos-4138758f4cc281578f6ddcc194a7ed44"
     },
     {
       "actividad": "Correo 2.1 (2 de 4) · Bimestral · Pre y Pos",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2026-12-28",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
+      "inicio": "2026-12-22",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
@@ -1009,9 +1029,9 @@
     {
       "actividad": "Correo 2.1 (2 de 4) · Cuatrimestral · Pre",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2026-12-28",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
+      "inicio": "2026-12-22",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado",
@@ -1027,11 +1047,11 @@
       "url": "https://app.notion.com/p/Correo-2-1-2-de-4-Cuatrimestral-Pre-4138758f4cc281bf9065cf08f0550c45"
     },
     {
-      "actividad": "Correo 2.1 (3 de 10) · Semestral · Pre y Pos",
+      "actividad": "Correo 2.1 (2 de 4) · Semestral · Pre y Pos",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2026-12-29",
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
+      "inicio": "2026-12-22",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
@@ -1044,14 +1064,14 @@
       ],
       "pieza": "https://app.notion.com/p/Recordatorio-Matr-cula-Financiera-Semestral-PRE-y-POS-Correo-2-1-recordatorio-pago-matr-cula-fina-3d88758f4cc280609e59ca1ea8f25df3",
       "semana": "L6 y L8 · Semana 5 · Diciembre 2026",
-      "url": "https://app.notion.com/p/Correo-2-1-3-de-10-Semestral-Pre-y-Pos-4138758f4cc281efbc6bc5c348a28818"
+      "url": "https://app.notion.com/p/Correo-2-1-2-de-4-Semestral-Pre-y-Pos-4138758f4cc281efbc6bc5c348a28818"
     },
     {
       "actividad": "Correo 2.1 (3 de 4) · Bimestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2027-01-04",
+      "inicio": "2026-12-29",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
@@ -1069,7 +1089,7 @@
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2027-01-04",
+      "inicio": "2026-12-29",
       "fin": null,
       "fecha_exacta": true,
       "nivel": "Pregrado",
@@ -1083,6 +1103,26 @@
       "pieza": "https://app.notion.com/p/Recordatorio-Matr-cula-Financiera-Cuatrimestral-Correo-2-1-recordatorio-pago-matr-cula-financiera-3de8758f4cc2807e9aa3e7fbd43cc82c",
       "semana": "M13 · Semana 1 · Enero 2027",
       "url": "https://app.notion.com/p/Correo-2-1-3-de-4-Cuatrimestral-Pre-4138758f4cc2817985c9cc64d7dfa67b"
+    },
+    {
+      "actividad": "Correo 2.1 (3 de 4) · Semestral · Pre y Pos",
+      "categoria": "Correo",
+      "estado": "Pendiente por enviar",
+      "grupo": "pendiente",
+      "inicio": "2026-12-29",
+      "fin": null,
+      "fecha_exacta": true,
+      "nivel": "Pregrado y Posgrado",
+      "periodicidad": "Semestral",
+      "periodo": "2027 1S",
+      "secuencia": "2.1",
+      "variante": "",
+      "responsables": [
+        "Natalia Marin Castro"
+      ],
+      "pieza": "https://app.notion.com/p/Recordatorio-Matr-cula-Financiera-Semestral-PRE-y-POS-Correo-2-1-recordatorio-pago-matr-cula-fina-3d88758f4cc280609e59ca1ea8f25df3",
+      "semana": "M6 y M8 · Semana 1 · Enero 2027",
+      "url": "https://app.notion.com/p/Correo-2-1-3-de-4-Semestral-Pre-y-Pos-4138758f4cc281b2bddefdb9929c3b18"
     },
     {
       "actividad": "Correo 3 · Cuatrimestral · Pre",
@@ -1105,7 +1145,43 @@
       "url": "https://app.notion.com/p/Correo-3-Cuatrimestral-Pre-4138758f4cc28189ac2cd688de331aad"
     },
     {
-      "actividad": "Correo 2.1 (4 de 10) · Semestral · Pre y Pos",
+      "actividad": "Correo 2.1 (4 de 4) · Bimestral · Pre y Pos",
+      "categoria": "Correo",
+      "estado": "Pendiente por enviar",
+      "grupo": "pendiente",
+      "inicio": "2027-01-07",
+      "fin": null,
+      "fecha_exacta": true,
+      "nivel": "Pregrado y Posgrado",
+      "periodicidad": "Bimestral",
+      "periodo": "2027 1B",
+      "secuencia": "2.1",
+      "variante": "",
+      "responsables": [],
+      "pieza": null,
+      "semana": "N19 · Semana 2 · Enero 2027",
+      "url": "https://app.notion.com/p/Correo-2-1-4-de-4-Bimestral-Pre-y-Pos-4138758f4cc281bd9ebec703589729f0"
+    },
+    {
+      "actividad": "Correo 2.1 (4 de 4) · Cuatrimestral · Pre",
+      "categoria": "Correo",
+      "estado": "Pendiente por enviar",
+      "grupo": "pendiente",
+      "inicio": "2027-01-07",
+      "fin": null,
+      "fecha_exacta": true,
+      "nivel": "Pregrado",
+      "periodicidad": "Cuatrimestral",
+      "periodo": "2027 1C",
+      "secuencia": "2.1",
+      "variante": "",
+      "responsables": [],
+      "pieza": null,
+      "semana": "N14 · Semana 2 · Enero 2027",
+      "url": "https://app.notion.com/p/Correo-2-1-4-de-4-Cuatrimestral-Pre-4138758f4cc2816aaa08ee373db63ade"
+    },
+    {
+      "actividad": "Correo 2.1 (4 de 4) · Semestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
@@ -1117,12 +1193,10 @@
       "periodo": "2027 1S",
       "secuencia": "2.1",
       "variante": "",
-      "responsables": [
-        "Natalia Marin Castro"
-      ],
-      "pieza": "https://app.notion.com/p/Recordatorio-Matr-cula-Financiera-Semestral-PRE-y-POS-Correo-2-1-recordatorio-pago-matr-cula-fina-3d88758f4cc280609e59ca1ea8f25df3",
-      "semana": "M6 y M8 · Semana 1 · Enero 2027",
-      "url": "https://app.notion.com/p/Correo-2-1-4-de-10-Semestral-Pre-y-Pos-4138758f4cc281b2bddefdb9929c3b18"
+      "responsables": [],
+      "pieza": null,
+      "semana": "N6 y N8 · Semana 2 · Enero 2027",
+      "url": "https://app.notion.com/p/Correo-2-1-4-de-4-Semestral-Pre-y-Pos-4138758f4cc281188050dc7338ab7ef5"
     },
     {
       "actividad": "Correo 4 · Cuatrimestral · Pre",
@@ -1145,66 +1219,32 @@
       "url": "https://app.notion.com/p/Correo-4-Cuatrimestral-Pre-4138758f4cc281fd9534e3c743afb687"
     },
     {
-      "actividad": "Correo 2.1 (4 de 4) · Bimestral · Pre y Pos",
+      "actividad": "Envió canales de atención 3 de 3",
       "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2027-01-11",
-      "fin": "2027-01-15",
-      "fecha_exacta": false,
+      "estado": "Listo para enviar",
+      "grupo": "en_curso",
+      "inicio": "2027-01-12",
+      "fin": null,
+      "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
-      "periodicidad": "Bimestral",
-      "periodo": "2027 1B",
-      "secuencia": "2.1",
+      "periodicidad": "Todas",
+      "periodo": "—",
+      "secuencia": "",
       "variante": "",
-      "responsables": [],
-      "pieza": null,
-      "semana": "N19 · Semana 2 · Enero 2027",
-      "url": "https://app.notion.com/p/Correo-2-1-4-de-4-Bimestral-Pre-y-Pos-4138758f4cc281bd9ebec703589729f0"
-    },
-    {
-      "actividad": "Correo 2.1 (4 de 4) · Cuatrimestral · Pre",
-      "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2027-01-11",
-      "fin": "2027-01-15",
-      "fecha_exacta": false,
-      "nivel": "Pregrado",
-      "periodicidad": "Cuatrimestral",
-      "periodo": "2027 1C",
-      "secuencia": "2.1",
-      "variante": "",
-      "responsables": [],
-      "pieza": null,
-      "semana": "N14 · Semana 2 · Enero 2027",
-      "url": "https://app.notion.com/p/Correo-2-1-4-de-4-Cuatrimestral-Pre-4138758f4cc2816aaa08ee373db63ade"
-    },
-    {
-      "actividad": "Correo 3.1 (1 de 2) · Bimestral · Pre y Pos",
-      "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2027-01-11",
-      "fin": "2027-01-15",
-      "fecha_exacta": false,
-      "nivel": "Pregrado y Posgrado",
-      "periodicidad": "Bimestral",
-      "periodo": "2027 1B",
-      "secuencia": "3.1",
-      "variante": "",
-      "responsables": [],
-      "pieza": null,
-      "semana": "N18 · Semana 2 · Enero 2027",
-      "url": "https://app.notion.com/p/Correo-3-1-1-de-2-Bimestral-Pre-y-Pos-4138758f4cc2813ca511e603360959ac"
+      "responsables": [
+        "Natalia Marin Castro"
+      ],
+      "pieza": "https://app.notion.com/p/Envio-canales-de-atenci-n-4368758f4cc280aba4b0fd3f57a52519",
+      "semana": "",
+      "url": "https://app.notion.com/p/Envi-canales-de-atenci-n-3-de-3-4368758f4cc2802f9121f587c4673d51"
     },
     {
       "actividad": "Correo 3.1 · Cuatrimestral · Pre",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2027-01-11",
-      "fin": "2027-01-15",
+      "inicio": "2027-01-13",
+      "fin": null,
       "fecha_exacta": false,
       "nivel": "Pregrado",
       "periodicidad": "Cuatrimestral",
@@ -1217,13 +1257,51 @@
       "url": "https://app.notion.com/p/Correo-3-1-Cuatrimestral-Pre-4138758f4cc281529e2ffebab69a22f9"
     },
     {
+      "actividad": "Correo 3 · Cuatrimestral · Pre (1)",
+      "categoria": "Correo",
+      "estado": "Pendiente por enviar",
+      "grupo": "pendiente",
+      "inicio": "2027-01-15",
+      "fin": null,
+      "fecha_exacta": true,
+      "nivel": "Pregrado",
+      "periodicidad": "Cuatrimestral",
+      "periodo": "2027 1C",
+      "secuencia": "3",
+      "variante": "",
+      "responsables": [
+        "Natalia Marin Castro"
+      ],
+      "pieza": "https://app.notion.com/p/Estudiante-Antiguo-Cuatrimestral-Correo-3-matr-cula-acad-3de8758f4cc2803b896fdf6984930289",
+      "semana": "M14 · Semana 1 · Enero 2027",
+      "url": "https://app.notion.com/p/Correo-3-Cuatrimestral-Pre-1-4368758f4cc280899397d138bebdd961"
+    },
+    {
+      "actividad": "Correo 3.1 (1 de 2) · Bimestral · Pre y Pos",
+      "categoria": "Correo",
+      "estado": "Pendiente por enviar",
+      "grupo": "pendiente",
+      "inicio": "2027-01-15",
+      "fin": null,
+      "fecha_exacta": false,
+      "nivel": "Pregrado y Posgrado",
+      "periodicidad": "Bimestral",
+      "periodo": "2027 1B",
+      "secuencia": "3.1",
+      "variante": "",
+      "responsables": [],
+      "pieza": null,
+      "semana": "N18 · Semana 2 · Enero 2027",
+      "url": "https://app.notion.com/p/Correo-3-1-1-de-2-Bimestral-Pre-y-Pos-4138758f4cc2813ca511e603360959ac"
+    },
+    {
       "actividad": "Correo 4 · Bimestral · Pre y Pos",
       "categoria": "Correo",
       "estado": "Pendiente por enviar",
       "grupo": "pendiente",
-      "inicio": "2027-01-11",
-      "fin": "2027-01-15",
-      "fecha_exacta": false,
+      "inicio": "2027-01-15",
+      "fin": null,
+      "fecha_exacta": true,
       "nivel": "Pregrado y Posgrado",
       "periodicidad": "Bimestral",
       "periodo": "2027 1B",
@@ -1233,24 +1311,6 @@
       "pieza": null,
       "semana": "N20 · Semana 2 · Enero 2027",
       "url": "https://app.notion.com/p/Correo-4-Bimestral-Pre-y-Pos-4138758f4cc281cb936bd4caba14bddc"
-    },
-    {
-      "actividad": "Correo 2.1 (5 de 10) · Semestral · Pre y Pos",
-      "categoria": "Correo",
-      "estado": "Pendiente por enviar",
-      "grupo": "pendiente",
-      "inicio": "2027-01-12",
-      "fin": null,
-      "fecha_exacta": true,
-      "nivel": "Pregrado y Posgrado",
-      "periodicidad": "Semestral",
-      "periodo": "2027 1S",
-      "secuencia": "2.1",
-      "variante": "",
-      "responsables": [],
-      "pieza": null,
-      "semana": "N6 y N8 · Semana 2 · Enero 2027",
-      "url": "https://app.notion.com/p/Correo-2-1-5-de-10-Semestral-Pre-y-Pos-4138758f4cc281188050dc7338ab7ef5"
     },
     {
       "actividad": "Correo 3 · Semestral · Pre y Pos",
