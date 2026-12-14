@@ -1,7 +1,18 @@
 {
-  "generado_en": "2026-12-14T09:19:25.664661+00:00",
-  "ultima_sincronizacion": "2026-12-11 12:07",
-  "estado": "ok",
+  "generado_en": "2026-12-14T15:25:27.212624+00:00",
+  "ultima_sincronizacion": "2026-12-14 10:25",
+  "estado": "alerta",
   "dias_revisados": 7,
-  "hallazgos": []
+  "hallazgos": [
+    {
+      "id": "cambios_masivos",
+      "nivel": "alerta",
+      "sync": "2026-12-14 10:25",
+      "n": 283,
+      "casos": [],
+      "titulo": "283 casos cambiaron en una sola sincronización",
+      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
+      "reciente": true
+    }
+  ]
 }
