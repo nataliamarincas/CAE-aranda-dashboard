@@ -1,9 +1,19 @@
 {
-  "generado_en": "2026-12-14T21:59:13.192684+00:00",
+  "generado_en": "2026-12-15T11:01:52.981642+00:00",
   "ultima_sincronizacion": "2026-12-14 16:59",
-  "estado": "aviso",
+  "estado": "ok",
   "dias_revisados": 7,
   "hallazgos": [
+    {
+      "id": "cambios_masivos",
+      "nivel": "alerta",
+      "sync": "2026-12-14 10:25",
+      "n": 283,
+      "casos": [],
+      "titulo": "283 casos cambiaron en una sola sincronización",
+      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
+      "reciente": false
+    },
     {
       "id": "persona_masiva",
       "nivel": "aviso",
@@ -29,16 +39,6 @@
       "persona": "Gustavo Coque Alegria",
       "titulo": "Gustavo Coque Alegria: 41 casos con cambios en una sincronización",
       "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
-      "reciente": true
-    },
-    {
-      "id": "cambios_masivos",
-      "nivel": "alerta",
-      "sync": "2026-12-14 10:25",
-      "n": 283,
-      "casos": [],
-      "titulo": "283 casos cambiaron en una sola sincronización",
-      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
       "reciente": false
     }
   ]
