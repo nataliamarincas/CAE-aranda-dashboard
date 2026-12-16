@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-16T09:25:12.219650",
+  "generado_en": "2026-12-16T14:01:55.422491",
   "fuente": "Notion · Cronograma Journey · Estudiantes Antiguos",
   "fuente_url": "https://app.notion.com/p/3ce8758f4cc280daa475da39fcd1a557",
-  "avance": 28.4,
+  "avance": 29.1,
   "actividades": [
     {
       "actividad": "Correo Reintegro · Semestral · Pos",
@@ -913,8 +913,8 @@
     {
       "actividad": "Envió canales de atención 2 de 3",
       "categoria": "Correo",
-      "estado": "Listo para enviar",
-      "grupo": "en_curso",
+      "estado": "Enviado / Realizado",
+      "grupo": "completo",
       "inicio": "2026-12-16",
       "fin": null,
       "fecha_exacta": true,
