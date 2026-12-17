@@ -1,46 +1,9 @@
 {
-  "generado_en": "2026-12-17T21:31:11.231784+00:00",
+  "generado_en": "2026-12-17T21:34:40.367351+00:00",
   "ultima_sincronizacion": "2026-12-17 16:31",
-  "estado": "alerta",
+  "estado": "ok",
   "dias_revisados": 7,
   "hallazgos": [
-    {
-      "id": "cambios_masivos",
-      "nivel": "alerta",
-      "sync": "2026-12-17 16:31",
-      "n": 294,
-      "casos": [],
-      "titulo": "294 casos cambiaron en una sola sincronización",
-      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
-      "reciente": true
-    },
-    {
-      "id": "persona_masiva",
-      "nivel": "aviso",
-      "sync": "2026-12-17 16:31",
-      "n": 41,
-      "casos": [
-        "RQ-10015",
-        "RQ-10059",
-        "RQ-10082",
-        "RQ-10132",
-        "RQ-10136",
-        "RQ-10141",
-        "RQ-10149",
-        "RQ-10165",
-        "RQ-10237",
-        "RQ-10266",
-        "RQ-10270",
-        "RQ-10284",
-        "RQ-10292",
-        "RQ-10306",
-        "RQ-10310"
-      ],
-      "persona": "Miguel Angel Chavarro Chamorro",
-      "titulo": "Miguel Angel Chavarro Chamorro: 41 casos con cambios en una sincronización",
-      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
-      "reciente": true
-    },
     {
       "id": "cambios_masivos",
       "nivel": "alerta",
@@ -75,6 +38,43 @@
       ],
       "persona": "Gustavo Coque Alegria",
       "titulo": "Gustavo Coque Alegria: 41 casos con cambios en una sincronización",
+      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
+      "reciente": false
+    },
+    {
+      "id": "cambios_masivos",
+      "nivel": "alerta",
+      "sync": "2026-12-17 16:31",
+      "n": 294,
+      "casos": [],
+      "titulo": "294 casos cambiaron en una sola sincronización",
+      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
+      "reciente": false
+    },
+    {
+      "id": "persona_masiva",
+      "nivel": "aviso",
+      "sync": "2026-12-17 16:31",
+      "n": 41,
+      "casos": [
+        "RQ-10015",
+        "RQ-10059",
+        "RQ-10082",
+        "RQ-10132",
+        "RQ-10136",
+        "RQ-10141",
+        "RQ-10149",
+        "RQ-10165",
+        "RQ-10237",
+        "RQ-10266",
+        "RQ-10270",
+        "RQ-10284",
+        "RQ-10292",
+        "RQ-10306",
+        "RQ-10310"
+      ],
+      "persona": "Miguel Angel Chavarro Chamorro",
+      "titulo": "Miguel Angel Chavarro Chamorro: 41 casos con cambios en una sincronización",
       "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
       "reciente": false
     }
