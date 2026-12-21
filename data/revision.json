@@ -1,19 +1,9 @@
 {
-  "generado_en": "2026-12-21T00:06:57.758010+00:00",
+  "generado_en": "2026-12-21T21:53:08.418811+00:00",
   "ultima_sincronizacion": "2026-12-18 17:24",
   "estado": "ok",
   "dias_revisados": 7,
   "hallazgos": [
-    {
-      "id": "cambios_masivos",
-      "nivel": "alerta",
-      "sync": "2026-12-14 10:25",
-      "n": 283,
-      "casos": [],
-      "titulo": "283 casos cambiaron en una sola sincronización",
-      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
-      "reciente": false
-    },
     {
       "id": "persona_masiva",
       "nivel": "aviso",
