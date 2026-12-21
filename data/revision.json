@@ -1,36 +1,9 @@
 {
-  "generado_en": "2026-12-21T21:53:08.418811+00:00",
+  "generado_en": "2026-12-21T22:46:56.656045+00:00",
   "ultima_sincronizacion": "2026-12-18 17:24",
   "estado": "ok",
   "dias_revisados": 7,
   "hallazgos": [
-    {
-      "id": "persona_masiva",
-      "nivel": "aviso",
-      "sync": "2026-12-14 16:59",
-      "n": 41,
-      "casos": [
-        "RQ-10034",
-        "RQ-10036",
-        "RQ-10039",
-        "RQ-10040",
-        "RQ-10041",
-        "RQ-10044",
-        "RQ-10048",
-        "RQ-10052",
-        "RQ-10057",
-        "RQ-10061",
-        "RQ-10063",
-        "RQ-10079",
-        "RQ-10108",
-        "RQ-10110",
-        "RQ-10142"
-      ],
-      "persona": "Gustavo Coque Alegria",
-      "titulo": "Gustavo Coque Alegria: 41 casos con cambios en una sincronización",
-      "detalle": "Muchos casos de una misma persona a la vez. Verifique en Aranda si fue trabajo real o un proceso del sistema.",
-      "reciente": false
-    },
     {
       "id": "cambios_masivos",
       "nivel": "alerta",
