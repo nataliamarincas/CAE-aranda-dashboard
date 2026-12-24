@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-24T01:05:52.095610+00:00",
+  "generado_en": "2026-12-24T19:42:50.851345+00:00",
   "ultima_sincronizacion": "2026-12-18 17:24",
   "estado": "alerta",
   "dias_revisados": 7,
@@ -7,7 +7,7 @@
     {
       "id": "casos_desactualizados",
       "nivel": "alerta",
-      "n": 3,
+      "n": 4,
       "casos": [],
       "titulo": "No hay casos registrados desde el 2026-12-18",
       "detalle": "Puede que el archivo Casos.xlsx de Drive no se haya actualizado. Suba la exportación del día.",
@@ -16,7 +16,7 @@
     {
       "id": "tareas_desactualizadas",
       "nivel": "aviso",
-      "n": 3,
+      "n": 4,
       "casos": [],
       "titulo": "No hay tareas creadas desde el 2026-12-18",
       "detalle": "Puede que el archivo Tareas.csv de Drive no se haya actualizado.",
