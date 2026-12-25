@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-25T01:01:59.371887+00:00",
+  "generado_en": "2026-12-25T19:29:30.569457+00:00",
   "ultima_sincronizacion": "2026-12-18 17:24",
   "estado": "alerta",
   "dias_revisados": 7,
@@ -7,7 +7,7 @@
     {
       "id": "casos_desactualizados",
       "nivel": "alerta",
-      "n": 4,
+      "n": 5,
       "casos": [],
       "titulo": "No hay casos registrados desde el 2026-12-18",
       "detalle": "Puede que el archivo Casos.xlsx de Drive no se haya actualizado. Suba la exportación del día.",
@@ -16,47 +16,11 @@
     {
       "id": "tareas_desactualizadas",
       "nivel": "aviso",
-      "n": 4,
+      "n": 5,
       "casos": [],
       "titulo": "No hay tareas creadas desde el 2026-12-18",
       "detalle": "Puede que el archivo Tareas.csv de Drive no se haya actualizado.",
       "reciente": true
-    },
-    {
-      "id": "cambios_masivos",
-      "nivel": "alerta",
-      "sync": "2026-12-18 12:33",
-      "n": 697,
-      "casos": [],
-      "titulo": "697 casos cambiaron en una sola sincronización",
-      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
-      "reciente": false
-    },
-    {
-      "id": "salieron_del_export",
-      "nivel": "aviso",
-      "sync": "2026-12-18 12:33",
-      "n": 635,
-      "casos": [
-        "RQ-1560",
-        "RQ-1598",
-        "RQ-1673",
-        "RQ-168",
-        "RQ-169",
-        "RQ-171",
-        "RQ-179",
-        "RQ-180",
-        "RQ-1819",
-        "RQ-187",
-        "RQ-1906",
-        "RQ-194",
-        "RQ-2093",
-        "RQ-2102",
-        "RQ-2114"
-      ],
-      "titulo": "635 casos dejaron de venir en la exportación",
-      "detalle": "Revise si el reporte de Aranda cambió de filtro o de rango de fechas.",
-      "reciente": false
     },
     {
       "id": "cambios_masivos",
