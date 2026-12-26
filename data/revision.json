@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-25T20:58:30.934268+00:00",
+  "generado_en": "2026-12-26T00:50:29.362336+00:00",
   "ultima_sincronizacion": "2026-12-18 17:24",
   "estado": "alerta",
   "dias_revisados": 7,
@@ -21,16 +21,6 @@
       "titulo": "No hay tareas creadas desde el 2026-12-18",
       "detalle": "Puede que el archivo Tareas.csv de Drive no se haya actualizado.",
       "reciente": true
-    },
-    {
-      "id": "cambios_masivos",
-      "nivel": "alerta",
-      "sync": "2026-12-18 17:24",
-      "n": 873,
-      "casos": [],
-      "titulo": "873 casos cambiaron en una sola sincronización",
-      "detalle": "Es mucho más de lo normal. Puede ser un cierre masivo, una migración o una exportación distinta. Revise la gestión de ese día antes de usarla.",
-      "reciente": false
     }
   ]
 }
